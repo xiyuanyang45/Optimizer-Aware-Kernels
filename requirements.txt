@@ -1,0 +1,9 @@
+# Versions the reported numbers were produced with (Python 3.12).
+# Nothing here is pinned tightly on purpose -- the code uses only stable
+# torch.func / transformers APIs -- but these are the tested combination.
+torch>=2.1          # tested with 2.8.0+cu128; needs torch.func (jacrev, functional_call)
+transformers>=4.40  # tested with 4.56.0
+datasets>=2.18      # tested with 4.0.0
+scikit-learn>=1.3   # tested with 1.7.1; Ridge solver for kernel regression
+numpy>=1.26         # tested with 2.3.2
+tqdm>=4.66

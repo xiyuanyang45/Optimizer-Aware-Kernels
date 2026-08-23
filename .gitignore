@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# experiment outputs
+logs/
+results/raw/
+*.npz
+nohup.out
+
+# local editor / OS noise
+.DS_Store
+.vscode/
+.idea/
